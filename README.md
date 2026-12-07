@@ -44,7 +44,7 @@ The original lives in the browser's **right-click context menu** (`contexts: ["s
 | Toast feedback | ✅ (chrome.notifications) | ✅ (DOM toast) |
 | Cross-browser (Firefox/Safari) | ❌ Chromium-only | ✅ Tampermonkey-supported browsers |
 
-[GUESS] The upstream column is taken from earlier notes and has not been re-checked against the upstream source. The userscript column is [VERIFIED] against `copy-highlighted-links.user.js`.
+[GUESS] The upstream column is taken from earlier notes and has not been re-checked against the upstream source. The userscript column was checked against `copy-highlighted-links.user.js` on 2026-12-07.
 
 ## Compatibility
 
