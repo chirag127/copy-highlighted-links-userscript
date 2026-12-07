@@ -1,0 +1,25 @@
+---
+type: Playbook
+description: Checks and manual tests for the userscript.
+tags: [userscript, commands, testing]
+generated: {by: claude-code, at: 2026-12-07}
+---
+
+# Commands
+
+No package.json, build or automated tests exist.
+
+## Syntax check
+
+```sh
+node --check copy-highlighted-links.user.js
+```
+
+Healthy output: nothing, exit code 0. Verified 2026-12-07.
+
+## Manual test
+
+1. Install the raw script URL in Tampermonkey, Violentmonkey or ScriptCat.
+2. Select text with links and choose **Copy highlighted links** from the manager menu.
+3. Healthy result: toast `Copied N links to clipboard`, and the clipboard holds one URL per line.
+4. With no links selected, the toast reads `No links found in selection`.

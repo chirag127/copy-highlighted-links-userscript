@@ -60,3 +60,21 @@ The script reads `<a href>` elements and rendered text inside your current page'
 ## License
 
 MIT. See [LICENSE](../../LICENSE).
+
+## Development
+
+There is no build step, package manager or test suite. The script is a single file.
+
+- Syntax check: `node --check copy-highlighted-links.user.js` (prints nothing and exits 0 when healthy).
+- Manual test: install the script, select text with links on any page, run the menu command, paste the clipboard.
+- Devtools: `window.__copyHighlightedLinks()` runs the same action from the page console. [GUESS] This global may not be visible from the page context under sandboxed managers.
+
+## Configuration
+
+There are no settings. The menu command uses access key `c`. Bump `@version` in the metadata block so managers pick up updates.
+
+## Project layout
+
+- `copy-highlighted-links.user.js`: the userscript (metadata block and code).
+- `okf/`: OKF v0.3 knowledge bundle.
+- `LICENSE`: MIT license.
