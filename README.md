@@ -44,6 +44,8 @@ The original lives in the browser's **right-click context menu** (`contexts: ["s
 | Toast feedback | ✅ (chrome.notifications) | ✅ (DOM toast) |
 | Cross-browser (Firefox/Safari) | ❌ Chromium-only | ✅ Tampermonkey-supported browsers |
 
+[GUESS] The upstream column is taken from earlier notes and has not been re-checked against the upstream source. The userscript column is [VERIFIED] against `copy-highlighted-links.user.js`.
+
 ## Compatibility
 
 | Manager | Status |
@@ -52,6 +54,8 @@ The original lives in the browser's **right-click context menu** (`contexts: ["s
 | Violentmonkey (Chrome/Firefox) | ✅ |
 | ScriptCat (Chrome/Edge) | ✅ |
 | Greasemonkey 4+ (Firefox legacy) | ⚠️ — uses `GM_*` not `GM.*`. The menu is registered only when `GM_registerMenuCommand` exists, so without it there is no menu entry. [LIKELY] Porting needs both `GM.setClipboard` and `GM.registerMenuCommand`. |
+
+[GUESS] The ✅ rows have not been tested in each manager; they assume support for `GM_registerMenuCommand` and `GM_setClipboard`.
 
 ## Privacy
 
