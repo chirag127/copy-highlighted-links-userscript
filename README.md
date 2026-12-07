@@ -12,7 +12,7 @@ Select any text on a page that contains links → trigger the Tampermonkey menu 
 
 [Click here to install in Tampermonkey / Violentmonkey / ScriptCat](https://raw.githubusercontent.com/chirag127/copy-highlighted-links-userscript/main/copy-highlighted-links.user.js)
 
-Auto-updates on every push via the `@updateURL` metadata.
+Managers check `@updateURL` and install an update only when `@version` is bumped. [LIKELY] Check timing depends on the manager.
 
 ## Usage
 
