@@ -1,4 +1,4 @@
-> Maintained in [chirag127/copy-highlighted-links-userscript](https://github.com/chirag127/copy-highlighted-links-userscript). [Install](https://raw.githubusercontent.com/chirag127/copy-highlighted-links-userscript/main/copy-highlighted-links.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+> Maintained in [chirag127/copy-highlighted-links-userscript](https://github.com/chirag127/copy-highlighted-links-userscript). [Install](https://raw.githubusercontent.com/chirag127/copy-highlighted-links-userscript/main/copy-highlighted-links.user.js) · [Catalog](https://userscripts-f41.pages.dev/)
 
 # copy-highlighted-links
 
